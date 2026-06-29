@@ -650,7 +650,7 @@ GROQ_API_KEY=your_groq_api_key
 ## Run Server
 
 ```
-uvicorn app.main:app --reload
+python run.py  
 ```
 
 Backend runs on
@@ -658,6 +658,10 @@ Backend runs on
 ```
 http://127.0.0.1:8000
 ```
+
+## Run frontend
+streamlit run app.py
+
 
 
 
