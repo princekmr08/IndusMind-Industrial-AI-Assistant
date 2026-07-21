@@ -5,47 +5,105 @@ import Documents from "./pages/Documents";
 import Search from "./pages/Search";
 import Settings from "./pages/Settings";
 
+
 function App() {
+
   return (
+
     <Routes>
 
-      {/* Default Route */}
+
+      {/* Default */}
 
       <Route
         path="/"
-        element={<Navigate to="/chat" replace />}
+        element={
+          <Navigate
+            to="/chat"
+            replace
+          />
+        }
       />
+
+
 
       {/* Chat */}
 
       <Route
+
         path="/chat"
-        element={<Dashboard />}
+
+        element={
+          <Dashboard />
+        }
+
       />
+
+
 
       {/* Documents */}
 
       <Route
+
         path="/documents"
-        element={<Documents />}
+
+        element={
+          <Documents />
+        }
+
       />
 
-      {/* Search */}
+
+
+      {/* Semantic Search */}
 
       <Route
+
         path="/search"
-        element={<Search />}
+
+        element={
+          <Search />
+        }
+
       />
+
+
 
       {/* Settings */}
 
       <Route
+
         path="/settings"
-        element={<Settings />}
+
+        element={
+          <Settings />
+        }
+
       />
 
+
+
+      {/* Unknown routes */}
+
+      <Route
+
+        path="*"
+
+        element={
+          <Navigate
+            to="/chat"
+            replace
+          />
+        }
+
+      />
+
+
     </Routes>
+
   );
+
 }
+
 
 export default App;
