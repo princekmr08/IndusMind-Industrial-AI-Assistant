@@ -9,7 +9,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🤖 Industrial AI Assistant")
+st.title("🤖 Industrial AI Assistant");
 
 if "session_id" not in st.session_state:
     st.session_state.session_id = None
